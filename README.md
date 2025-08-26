@@ -1,16 +1,19 @@
-## Hi there 👋
+# Wontae Kim
 
-<!--
-**arizona1004/arizona1004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## What I Learned
+- How to commit and push changes on GitHub
+- The difference between cloning and forking
+- How to open a pull request and merge changes
 
-Here are some ideas to get you started:
+## What I Am Still Confused About
+- How to handle merge conflicts
+- When to use branches in small projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Confirmation
+- Finished the Git & GitHub Crash Course
+- Completed the intro assignment steps
+
+## About Me
+- Interested in Artificial Intelligence and Cybersecurity
+- Working on IoT beverage dispenser projects
+- Hobby: cooking and coffee brewing ☕
